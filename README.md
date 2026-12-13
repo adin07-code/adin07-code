@@ -1,6 +1,6 @@
 # Hi, I'm Adin Nugraha 👋
 
-**Informatics Engineering Student (Semester 7, GPA 3.76/4.00)** at **Universitas Muhammadiyah Cirebon** | **Full-Stack Web & Mobile Developer** | **MTCNA Certified**
+**Informatics Engineering Student (Semester 7, GPA 3.76/4.00)** at **Universitas Muhammadiyah Cirebon** | **Teaching Assistant (Pemrograman Berbasis Platform)** | **Full-Stack Web & Mobile Developer** | **MTCNA Certified**
 
 I build responsive, production-ready web and mobile applications—from village information portals and UMKM e-commerce platforms to interactive web apps and AI-assisted mobile apps.
 
@@ -14,7 +14,7 @@ I build responsive, production-ready web and mobile applications—from village 
 ### 🛠️ Tech Stack & Certifications
 - **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS
 - **Backend:** PHP, Laravel, Blade, Node.js, REST API, MySQL
-- **Mobile:** React Native, Expo
+- **Mobile & Desktop:** React Native, Expo, Flutter, Python Tkinter
 - **Networking & Infrastructure:** MikroTik RouterOS (**MTCNA Certified** — MikroTik Certified Network Associate), Git, GitHub, Hostinger Deployment
 
 ---
@@ -24,6 +24,8 @@ I build responsive, production-ready web and mobile applications—from village 
 | Project | Stack | Live Site |
 |---|---|---|
 | **Personal Portfolio** | HTML, CSS, JavaScript | [adinnugraha.site](https://adinnugraha.site/) |
+| **SIA Akademik & E-Class UMC (Multi-Role PBP)** | PHP, Node.js, Flutter, Python Tkinter | [pbp.adinnugraha.site](https://pbp.adinnugraha.site/) ([Repo](https://github.com/adin07-code/asdos-pbp-web-mobile-visual)) |
+| **AsdosHub PBP — Portal Asisten Dosen** | PHP REST API, Node.js, Python Tkinter | [pbp.adinnugraha.site/asdos](https://pbp.adinnugraha.site/asdos/) ([Repo](https://github.com/adin07-code/asdos-pbp-web-mobile-visual)) |
 | **Website Resmi KKM 14 Desa Panambangan** | Next.js, TypeScript, Tailwind CSS | [desa-panambangan.id](https://desa-panambangan.id/) |
 | **Sistem Informasi Desa Gunungwangi** | HTML, CSS, JavaScript | [desa-gunungwangi.adinnugraha.site](https://desa-gunungwangi.adinnugraha.site/) |
 | **Toko UMKM Kembang Tahu Pak Ujang** | Laravel, PHP, Blade, MySQL | [toko.desa-panambangan.id](https://toko.desa-panambangan.id/) |
